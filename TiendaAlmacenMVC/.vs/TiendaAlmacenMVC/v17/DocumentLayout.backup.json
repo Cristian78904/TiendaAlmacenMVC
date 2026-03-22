@@ -1,0 +1,421 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\articles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\articles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\articles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\articles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\articles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\articles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\articles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\articles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\articles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\articles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\repositories\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\repositories\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\repositories\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\repositories\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\migrations\\20260213140240_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\migrations\\20260213140240_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\dtos\\articledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\dtos\\articledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\data\\designtimedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\data\\designtimedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|c:\\users\\crist\\source\\repos\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc\\tiendaalmacenmvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B94DA271-7F86-443D-8645-835A13B6BAD9}|TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj|solutionrelative:tiendaalmacenmvc\\tiendaalmacenmvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T21:07:01.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Create.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Articles\\Create.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Create.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Articles\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:35:33.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Articles\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Delete.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Articles\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:36:27.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Index.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Articles\\Index.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Index.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Articles\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:34:22.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Details.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Articles\\Details.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Details.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Articles\\Details.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwDQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:35:14.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Articles\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Articles\\Edit.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Articles\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:35:56.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-19T21:13:30.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T12:12:39.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Home\\privacy.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\Home\\privacy.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\Home\\privacy.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\Home\\privacy.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T15:06:51.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T21:08:57.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T14:26:51.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Program.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:58:41.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\appsettings.json",
+              "RelativeToolTip": "TiendaAlmacenMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T20:11:05.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Controllers\\ArticlesController.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:27:03.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Services\\IArticleService.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Services\\IArticleService.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Services\\IArticleService.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Services\\IArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:23:23.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Services\\ArticleService.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Services\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Services\\ArticleService.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Services\\ArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:24:11.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Repositories\\IArticleRepository.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Repositories\\IArticleRepository.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Repositories\\IArticleRepository.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Repositories\\IArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:21:27.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Repositories\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Repositories\\ArticleRepository.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Repositories\\ArticleRepository.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Repositories\\ArticleRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:22:08.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Models\\Article.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Models\\Article.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Models\\Article.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:08:11.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260213140240_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Migrations\\20260213140240_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Migrations\\20260213140240_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Migrations\\20260213140240_InitialCreate.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Migrations\\20260213140240_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T14:02:41.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:25:24.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\DTOs\\ArticleDto.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\DTOs\\ArticleDto.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\DTOs\\ArticleDto.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\DTOs\\ArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:09:07.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DesignTimeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Data\\DesignTimeDbContext.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Data\\DesignTimeDbContext.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Data\\DesignTimeDbContext.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Data\\DesignTimeDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:10:04.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TiendaAlmacenMVC\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:38:57.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TiendaAlmacenMVC.csproj",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj",
+              "RelativeDocumentMoniker": "TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj",
+              "RelativeToolTip": "TiendaAlmacenMVC\\TiendaAlmacenMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-13T13:19:58.349Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

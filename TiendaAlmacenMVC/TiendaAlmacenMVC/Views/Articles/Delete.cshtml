@@ -1,0 +1,18 @@
+﻿@model TiendaAlmacenMVC.DTOs.ArticleDto
+
+<div class="container mt-4">
+    <h1 class="text-danger">Eliminar Artículo</h1>
+    <h3>¿Estás seguro de que quieres eliminar este artículo?</h3>
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Descripcion</h5>
+            <p class="card-text"><strong>Precio:</strong> <span class="text-success">@Model.Precio.ToString("C")</span></p>
+            <p class="card-text"><strong>ID:</strong> @Model.Id</p>
+        </div>
+    </div>
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Eliminar" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-secondary ml-2">Cancelar</a>
+    </form>
+</div>
